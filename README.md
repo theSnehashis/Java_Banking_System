@@ -1,4 +1,4 @@
-# Java Banking Management System --- Level 1
+# Java Banking Management System
 
 A console-based **Java OOP Banking Management System** designed to
 demonstrate practical object-oriented programming concepts through a
